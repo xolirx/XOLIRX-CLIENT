@@ -21,9 +21,14 @@ XOLIRX VPN — авторский клиент подписок. Приложе�
 
 ## Скачать
 
-1. Откройте [последний релиз](https://github.com/xolirx/XOLIRX-CLIENT/releases/latest).
-2. Скачайте `XOLIRX.exe` (portable, установка не нужна).
-3. Запустите файл. Windows SmartScreen может предупредить, потому что сборка не подписана сертификатом: «Подробнее» → «Выполнить в любом случае».
+Откройте [последний релиз](https://github.com/xolirx/XOLIRX-CLIENT/releases/latest) и выберите один из вариантов:
+
+| Вариант | Файл | Для чего |
+| --- | --- | --- |
+| **Установщик** (рекомендуется) | `XOLIRX_Setup_2.2.2.exe` | Ярлыки в меню «Пуск» и на рабочем столе, штатное удаление через «Программы и компоненты». Устанавливается для текущего пользователя, права администратора не нужны. |
+| **Portable** | `XOLIRX.exe` | Один файл, установка не требуется — удобно запускать с флешки. |
+
+Windows SmartScreen может предупредить, потому что сборка не подписана сертификатом: «Подробнее» → «Выполнить в любом случае».
 
 Ядра Xray-core и sing-box скачиваются автоматически при первом подключении и проверяются по SHA-256. Для этого нужен интернет один раз.
 
@@ -70,7 +75,7 @@ XOLIRX VPN — авторский клиент подписок. Приложе�
 
 ## Как начать
 
-1. Запустите `XOLIRX.exe`.
+1. Установите `XOLIRX_Setup_2.2.2.exe` или запустите portable `XOLIRX.exe`.
 2. Откройте вкладку **Подписки** и вставьте ссылку на подписку или ключ.
 3. Дождитесь загрузки списка серверов.
 4. Выберите узел (или включите **авто**) и нажмите **Подключить**.
@@ -135,7 +140,7 @@ TUN создаёт виртуальный сетевой адаптер и ме�
 
 **XOLIRX VPN** is a portable Windows 10/11 subscription client built on Xray-core and sing-box. It supports VLESS (Reality/TLS, TCP/XHTTP/WS/gRPC), VMess, Trojan, Shadowsocks, Hysteria2, SOCKS5 and HTTP proxies; imports Xray JSON, sing-box JSON, Clash/Mihomo YAML, base64 lists and single keys; verifies the external IP before and after connecting; refreshes subscriptions at startup and on the provider's schedule; and ships with Russian and English UI.
 
-Download the latest `XOLIRX.exe` from [Releases](https://github.com/xolirx/XOLIRX-CLIENT/releases/latest). No installation is required. Administrator rights are needed only for TUN mode and Kill Switch.
+Download the latest release from [Releases](https://github.com/xolirx/XOLIRX-CLIENT/releases/latest): `XOLIRX_Setup_2.2.2.exe` (installer with Start Menu and desktop shortcuts, per-user, no admin rights) or `XOLIRX.exe` (portable, no installation). Administrator rights are needed only for TUN mode and Kill Switch.
 
 ---
 
