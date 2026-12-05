@@ -5,7 +5,7 @@
 
 [![Release](https://img.shields.io/github/v/release/xolirx/XOLIRX-CLIENT?label=release&color=2ea043)](https://github.com/xolirx/XOLIRX-CLIENT/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0078d4)](#системные-требования)
-[![Version](https://img.shields.io/badge/version-2.2.3-7aa2f7)](https://github.com/xolirx/XOLIRX-CLIENT/releases/tag/v2.2.3)
+[![Version](https://img.shields.io/badge/version-2.2.4-7aa2f7)](https://github.com/xolirx/XOLIRX-CLIENT/releases/tag/v2.2.4)
 
 [Скачать](#скачать) · [Возможности](#возможности) · [Как начать](#как-начать) · [FAQ](#faq) · [Обратная связь](#обратная-связь)
 
@@ -25,7 +25,7 @@ XOLIRX VPN — авторский клиент подписок. Приложе�
 
 | Вариант | Файл | Для чего |
 | --- | --- | --- |
-| **Установщик** (рекомендуется) | `XOLIRX_Setup_2.2.3.exe` | Ярлыки в меню «Пуск» и на рабочем столе, штатное удаление через «Программы и компоненты». Устанавливается для текущего пользователя, права администратора не нужны. |
+| **Установщик** (рекомендуется) | `XOLIRX_Setup_2.2.4.exe` | Ярлыки в меню «Пуск» и на рабочем столе, штатное удаление через «Программы и компоненты». Устанавливается для текущего пользователя, права администратора не нужны. |
 | **Portable** | `XOLIRX.exe` | Один файл, установка не требуется — удобно запускать с флешки. |
 
 Windows SmartScreen может предупредить, потому что сборка не подписана сертификатом: «Подробнее» → «Выполнить в любом случае».
@@ -65,6 +65,7 @@ Windows SmartScreen может предупредить, потому что с�
 - Трей: закрытие окна скрывает его, туннель продолжает работать. Полный выход — через меню иконки.
 - Автозапуск при старте Windows (отдельно от автоподключения).
 - Проверка обновлений через GitHub Releases прямо на вкладке «О программе».
+- **Своя картинка на фоне:** JPG, PNG или WebP до 25 МБ. Файл копируется в данные приложения, поэтому оригинал можно удалить; кнопка «Сбросить» возвращает штатный зимний пейзаж.
 - Раздел «Об авторе» с Telegram-каналом и необязательной поддержкой.
 
 ### Надёжность
@@ -75,7 +76,7 @@ Windows SmartScreen может предупредить, потому что с�
 
 ## Как начать
 
-1. Установите `XOLIRX_Setup_2.2.3.exe` или запустите portable `XOLIRX.exe`.
+1. Установите `XOLIRX_Setup_2.2.4.exe` или запустите portable `XOLIRX.exe`.
 2. Откройте вкладку **Подписки** и вставьте ссылку на подписку или ключ.
 3. Дождитесь загрузки списка серверов.
 4. Выберите узел (или включите **авто**) и нажмите **Подключить**.
@@ -120,7 +121,7 @@ TUN создаёт виртуальный сетевой адаптер и ме�
 Ядро уже подтвердило смену IP, поэтому интерфейс сразу показывает «Подключено». Дополнительная проверка браузерного стека выполняется в фоне: если системный прокси не применился, клиент честно отключится.
 
 **Подписка не обновляется автоматически. Что делать?**
-В версии 2.2.3 подписки обновляются при запуске и по расписанию провайдера. Проверьте, что ссылка доступна и не истекла; при необходимости нажмите «Обновить» на карточке подписки.
+Начиная с версии 2.2.3 подписки обновляются при запуске и по расписанию провайдера. Проверьте, что ссылка доступна и не истекла; при необходимости нажмите «Обновить» на карточке подписки.
 
 **Есть ли версия для macOS / Linux / Android / iOS?**
 Сейчас поддерживается только Windows 10/11 x64.
@@ -138,9 +139,9 @@ TUN создаёт виртуальный сетевой адаптер и ме�
 
 ## English
 
-**XOLIRX VPN** is a portable Windows 10/11 subscription client built on Xray-core and sing-box. It supports VLESS (Reality/TLS, TCP/XHTTP/WS/gRPC), VMess, Trojan, Shadowsocks, Hysteria2, SOCKS5 and HTTP proxies; imports Xray JSON, sing-box JSON, Clash/Mihomo YAML, base64 lists and single keys; verifies the external IP before and after connecting; refreshes subscriptions at startup and on the provider's schedule; and ships with Russian and English UI.
+**XOLIRX VPN** is a portable Windows 10/11 subscription client built on Xray-core and sing-box. It supports VLESS (Reality/TLS, TCP/XHTTP/WS/gRPC), VMess, Trojan, Shadowsocks, Hysteria2, SOCKS5 and HTTP proxies; imports Xray JSON, sing-box JSON, Clash/Mihomo YAML, base64 lists and single keys; verifies the external IP before and after connecting; refreshes subscriptions at startup and on the provider's schedule; and ships with Russian and English UI. You can also set your own background image (JPG, PNG or WebP up to 25 MB).
 
-Download the latest release from [Releases](https://github.com/xolirx/XOLIRX-CLIENT/releases/latest): `XOLIRX_Setup_2.2.3.exe` (installer with Start Menu and desktop shortcuts, per-user, no admin rights) or `XOLIRX.exe` (portable, no installation). Administrator rights are needed only for TUN mode and Kill Switch.
+Download the latest release from [Releases](https://github.com/xolirx/XOLIRX-CLIENT/releases/latest): `XOLIRX_Setup_2.2.4.exe` (installer with Start Menu and desktop shortcuts, per-user, no admin rights) or `XOLIRX.exe` (portable, no installation). Administrator rights are needed only for TUN mode and Kill Switch.
 
 ---
 
