@@ -5,7 +5,7 @@
 
 [![Release](https://img.shields.io/github/v/release/xolirx/XOLIRX-CLIENT?label=release&color=2ea043)](https://github.com/xolirx/XOLIRX-CLIENT/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0078d4)](#системные-требования)
-[![Version](https://img.shields.io/badge/version-2.2.4-7aa2f7)](https://github.com/xolirx/XOLIRX-CLIENT/releases/tag/v2.2.4)
+[![Version](https://img.shields.io/badge/version-2.3.0-7aa2f7)](https://github.com/xolirx/XOLIRX-CLIENT/releases/tag/v2.3.0)
 
 [Скачать](#скачать) · [Возможности](#возможности) · [Как начать](#как-начать) · [FAQ](#faq) · [Обратная связь](#обратная-связь)
 
@@ -25,7 +25,7 @@ XOLIRX VPN — авторский клиент подписок. Приложе�
 
 | Вариант | Файл | Для чего |
 | --- | --- | --- |
-| **Установщик** (рекомендуется) | `XOLIRX_Setup_2.2.4.exe` | Ярлыки в меню «Пуск» и на рабочем столе, штатное удаление через «Программы и компоненты». Устанавливается для текущего пользователя, права администратора не нужны. |
+| **Установщик** (рекомендуется) | `XOLIRX_Setup_2.3.0.exe` | Ярлыки в меню «Пуск» и на рабочем столе, штатное удаление через «Программы и компоненты». Устанавливается для текущего пользователя, права администратора не нужны. |
 | **Portable** | `XOLIRX.exe` | Один файл, установка не требуется — удобно запускать с флешки. |
 
 Windows SmartScreen может предупредить, потому что сборка не подписана сертификатом: «Подробнее» → «Выполнить в любом случае».
@@ -55,11 +55,24 @@ Windows SmartScreen может предупредить, потому что с�
 - **Автообновление подписок** по расписанию провайдера (`profile-update-interval`) и **при каждом запуске** приложения. Обновление идёт в фоне и не сбрасывает выбранный сервер.
 - Понятные ошибки, если сервер вернул HTML, пустой ответ или отказ по HWID.
 
+### Маршрутизация
+
+- **Профили в формате Happ:** deeplink `happ://routing/add/…` и `happ://routing/onadd/…`, JSON-профиль, ссылка на файл, HTTP-заголовок `routing` и GitHub-репозиторий.
+- Поддержаны поля Happ: `GlobalProxy`, `RouteOrder`, `DirectSites`, `DirectIp`, `ProxySites`, `ProxyIp`, `BlockSites`, `BlockIp`, `DomainStrategy`, `DnsHosts`, `Geoipurl`, `Geositeurl` и DNS-настройки.
+- Импорт из репозитория: например, `https://github.com/hydraponique/roscomvpn-routing` — XOLIRX сам найдёт JSON и deeplink-файлы.
+- **GlobalProxy: false** — через VPN идут только правила, остальное напрямую. **RouteOrder** задаёт приоритет block / proxy / direct.
+- Geo-правила (`geosite:` / `geoip:`) работают в Xray-core после загрузки `geoip.dat` и `geosite.dat`. В sing-box (Hysteria2) используются только явные домены и IP — приложение предупреждает об этом.
+- Экспорт любого профиля обратно в Happ-ссылку одной кнопкой.
+
 ### Интерфейс
 
 - Терминальная эстетика: моноширинный шрифт, тонкие линии, тёмный фон, цветные акценты.
-- Вкладки: **Главная**, **Подписки**, **Настройки**, **Журнал**, **О программе** (клавиши `1`–`5`).
+- Вкладки: **Главная**, **Подписки**, **Маршрутизация**, **Настройки**, **Журнал**, **О программе** (клавиши `1`–`6`).
 - Реальный список серверов с флагами, пингом и деталями узла.
+- **Темы и акцент:** Ice, Amber, Green, Mono, Night и любой свой цвет акцента.
+- **Анимации подключения:** индикатор сигнала, прогресс и мягкая пульсация активного узла.
+- **Онбординг:** короткий мастер для первой подписки и выбора режима; понятные пустые состояния.
+- **Уведомление о новой версии** при запуске и значок обновления в шапке — с переходом к загрузке.
 - Пинг — настоящий HTTPS-запрос через туннель каждого сервера, а не TCP-хендшейк. Пока проверка не выполнена, пинг нейтральный; `N/A` — только после исчерпания попыток.
 - **Русский и английский** интерфейс, переключение без перезапуска. Названия стран и городов тоже переводятся.
 - Трей: закрытие окна скрывает его, туннель продолжает работать. Полный выход — через меню иконки.
@@ -71,12 +84,13 @@ Windows SmartScreen может предупредить, потому что с�
 ### Надёжность
 
 - **Восстановление сети** после сбоя или аварийного завершения: системный прокси, правила firewall, TUN-адаптер и порты возвращаются в исходное состояние.
+- **Быстрое подключение:** системный прокси применяется сразу после запуска ядра (~1 с), а проверка IP и трафика идёт в фоне. Если сервер не пропускает трафик или IP не изменился — соединение сбрасывается и автоматически выбирается следующий сервер.
 - Диагностика: ядра, версии, порты, DNS, системный прокси, TUN, права, Kill Switch, автозапуск, файл лога.
 - Журнал без ключей и паролей: UUID, пароли и токены маскируются.
 
 ## Как начать
 
-1. Установите `XOLIRX_Setup_2.2.4.exe` или запустите portable `XOLIRX.exe`.
+1. Установите `XOLIRX_Setup_2.3.0.exe` или запустите portable `XOLIRX.exe`.
 2. Откройте вкладку **Подписки** и вставьте ссылку на подписку или ключ.
 3. Дождитесь загрузки списка серверов.
 4. Выберите узел (или включите **авто**) и нажмите **Подключить**.
@@ -88,7 +102,7 @@ Windows SmartScreen может предупредить, потому что с�
 | `Ctrl+Enter` | Подключить / отключить |
 | `Ctrl+R` | Обновить подписку |
 | `Esc` | Скрыть окно / закрыть модальное окно |
-| `1`–`5` | Переключение вкладок |
+| `1`–`6` | Переключение вкладок |
 
 ## Системные требования
 
@@ -141,7 +155,9 @@ TUN создаёт виртуальный сетевой адаптер и ме�
 
 **XOLIRX VPN** is a portable Windows 10/11 subscription client built on Xray-core and sing-box. It supports VLESS (Reality/TLS, TCP/XHTTP/WS/gRPC), VMess, Trojan, Shadowsocks, Hysteria2, SOCKS5 and HTTP proxies; imports Xray JSON, sing-box JSON, Clash/Mihomo YAML, base64 lists and single keys; verifies the external IP before and after connecting; refreshes subscriptions at startup and on the provider's schedule; and ships with Russian and English UI. You can also set your own background image (JPG, PNG or WebP up to 25 MB).
 
-Download the latest release from [Releases](https://github.com/xolirx/XOLIRX-CLIENT/releases/latest): `XOLIRX_Setup_2.2.4.exe` (installer with Start Menu and desktop shortcuts, per-user, no admin rights) or `XOLIRX.exe` (portable, no installation). Administrator rights are needed only for TUN mode and Kill Switch.
+Version 2.3.0 adds **Happ-compatible routing profiles** (deeplinks, JSON, file and GitHub repository import, global proxy and route order), **GeoIP/GeoSite support in Xray**, **themes and accent colors**, connection animations, an onboarding wizard and a **new-version notification** at startup. Connections are applied in about a second, verified in the background and automatically failed over to the next server if traffic does not pass.
+
+Download the latest release from [Releases](https://github.com/xolirx/XOLIRX-CLIENT/releases/latest): `XOLIRX_Setup_2.3.0.exe` (installer with Start Menu and desktop shortcuts, per-user, no admin rights) or `XOLIRX.exe` (portable, no installation). Administrator rights are needed only for TUN mode and Kill Switch.
 
 ---
 
