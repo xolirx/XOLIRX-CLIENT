@@ -5,7 +5,7 @@
 
 [![Release](https://img.shields.io/github/v/release/xolirx/XOLIRX-CLIENT?label=release&color=2ea043)](https://github.com/xolirx/XOLIRX-CLIENT/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0078d4)](#системные-требования)
-[![Version](https://img.shields.io/badge/version-2.3.0-7aa2f7)](https://github.com/xolirx/XOLIRX-CLIENT/releases/tag/v2.3.0)
+[![Version](https://img.shields.io/badge/version-2.4.0-7aa2f7)](https://github.com/xolirx/XOLIRX-CLIENT/releases/tag/v2.4.0)
 
 [Скачать](#скачать) · [Возможности](#возможности) · [Как начать](#как-начать) · [FAQ](#faq) · [Обратная связь](#обратная-связь)
 
@@ -17,7 +17,7 @@ XOLIRX VPN — авторский клиент подписок. Приложе�
 
 - Никаких встроенных подписок и «бесплатных» серверов — вы подключаете свою подписку.
 - Нет телеметрии и аналитики: настройки, журнал и ссылки хранятся только на компьютере.
-- Ядра проверяются по SHA-256 при первом скачивании.
+- Ядра проверяются по SHA-256 при скачивании, а Xray-core обновляется автоматически с GitHub.
 
 ## Скачать
 
@@ -25,12 +25,12 @@ XOLIRX VPN — авторский клиент подписок. Приложе�
 
 | Вариант | Файл | Для чего |
 | --- | --- | --- |
-| **Установщик** (рекомендуется) | `XOLIRX_Setup_2.3.0.exe` | Ярлыки в меню «Пуск» и на рабочем столе, штатное удаление через «Программы и компоненты». Устанавливается для текущего пользователя, права администратора не нужны. |
+| **Установщик** (рекомендуется) | `XOLIRX_Setup_2.4.0.exe` | Ярлыки в меню «Пуск» и на рабочем столе, штатное удаление через «Программы и компоненты». Устанавливается для текущего пользователя, права администратора не нужны. |
 | **Portable** | `XOLIRX.exe` | Один файл, установка не требуется — удобно запускать с флешки. |
 
 Windows SmartScreen может предупредить, потому что сборка не подписана сертификатом: «Подробнее» → «Выполнить в любом случае».
 
-Ядра Xray-core и sing-box скачиваются автоматически при первом подключении и проверяются по SHA-256. Для этого нужен интернет один раз.
+Ядра Xray-core и sing-box скачиваются автоматически при первом подключении и проверяются по SHA-256. Для этого нужен интернет один раз. После этого Xray-core сам проверяет новые версии на GitHub, скачивает их в фоне, проверяет SHA-256 и совместимость с текущим конфигом, а затем заменяет ядро — обновление подхватится при следующем подключении.
 
 > Требуются права администратора только для режима **TUN** и **Kill Switch**. Системный прокси работает без повышения прав.
 
@@ -78,19 +78,20 @@ Windows SmartScreen может предупредить, потому что с�
 - Трей: закрытие окна скрывает его, туннель продолжает работать. Полный выход — через меню иконки.
 - Автозапуск при старте Windows (отдельно от автоподключения).
 - Проверка обновлений через GitHub Releases прямо на вкладке «О программе».
-- **Своя картинка на фоне:** JPG, PNG или WebP до 25 МБ. Файл копируется в данные приложения, поэтому оригинал можно удалить; кнопка «Сбросить» возвращает штатный зимний пейзаж.
+- **Своя картинка на фоне:** по умолчанию фон пустой; JPG, PNG или WebP до 25 МБ можно выбрать в настройках. Файл копируется в данные приложения, поэтому оригинал можно удалить; кнопка «Сбросить» убирает фон полностью.
 - Раздел «Об авторе» с Telegram-каналом и необязательной поддержкой.
 
 ### Надёжность
 
 - **Восстановление сети** после сбоя или аварийного завершения: системный прокси, правила firewall, TUN-адаптер и порты возвращаются в исходное состояние.
 - **Быстрое подключение:** системный прокси применяется сразу после запуска ядра (~1 с), а проверка IP и трафика идёт в фоне. Если сервер не пропускает трафик или IP не изменился — соединение сбрасывается и автоматически выбирается следующий сервер.
+- **Автообновление Xray-core:** проверка новых релизов на GitHub, загрузка в фоне, проверка SHA-256 и тестовый запуск конфига. При ошибке или несовместимости остаётся рабочая версия. Отключается в настройках, там же есть ручная проверка.
 - Диагностика: ядра, версии, порты, DNS, системный прокси, TUN, права, Kill Switch, автозапуск, файл лога.
 - Журнал без ключей и паролей: UUID, пароли и токены маскируются.
 
 ## Как начать
 
-1. Установите `XOLIRX_Setup_2.3.0.exe` или запустите portable `XOLIRX.exe`.
+1. Установите `XOLIRX_Setup_2.4.0.exe` или запустите portable `XOLIRX.exe`.
 2. Откройте вкладку **Подписки** и вставьте ссылку на подписку или ключ.
 3. Дождитесь загрузки списка серверов.
 4. Выберите узел (или включите **авто**) и нажмите **Подключить**.
@@ -137,6 +138,9 @@ TUN создаёт виртуальный сетевой адаптер и ме�
 **Подписка не обновляется автоматически. Что делать?**
 Начиная с версии 2.2.3 подписки обновляются при запуске и по расписанию провайдера. Проверьте, что ссылка доступна и не истекла; при необходимости нажмите «Обновить» на карточке подписки.
 
+**Как обновляется Xray-core?**
+Приложение периодически проверяет последний релиз [XTLS/Xray-core](https://github.com/XTLS/Xray-core), скачивает Windows-сборку, сверяет SHA-256 и проверяет текущий конфиг пробным запуском. Обновление ставится, когда туннель выключен; при любой ошибке остаётся прежняя рабочая версия. Автообновление можно отключить в разделе «Настройки → Ядро», там же есть кнопка ручной проверки.
+
 **Есть ли версия для macOS / Linux / Android / iOS?**
 Сейчас поддерживается только Windows 10/11 x64.
 
@@ -155,9 +159,9 @@ TUN создаёт виртуальный сетевой адаптер и ме�
 
 **XOLIRX VPN** is a portable Windows 10/11 subscription client built on Xray-core and sing-box. It supports VLESS (Reality/TLS, TCP/XHTTP/WS/gRPC), VMess, Trojan, Shadowsocks, Hysteria2, SOCKS5 and HTTP proxies; imports Xray JSON, sing-box JSON, Clash/Mihomo YAML, base64 lists and single keys; verifies the external IP before and after connecting; refreshes subscriptions at startup and on the provider's schedule; and ships with Russian and English UI. You can also set your own background image (JPG, PNG or WebP up to 25 MB).
 
-Version 2.3.0 adds **Happ-compatible routing profiles** (deeplinks, JSON, file and GitHub repository import, global proxy and route order), **GeoIP/GeoSite support in Xray**, **themes and accent colors**, connection animations, an onboarding wizard and a **new-version notification** at startup. Connections are applied in about a second, verified in the background and automatically failed over to the next server if traffic does not pass.
+Version 2.4.0 adds **automatic Xray-core updates**: the client checks the official GitHub release, downloads the Windows build in the background, verifies SHA-256 and tests the current config before switching, and keeps the previous working core on any failure. The update is installed while the tunnel is off and is picked up on the next connection; it can be disabled in Settings → Core. This release also ships with Xray-core 26.11.9 and the Happ-compatible routing profiles, themes, onboarding and fast verified connections introduced in 2.3.0.
 
-Download the latest release from [Releases](https://github.com/xolirx/XOLIRX-CLIENT/releases/latest): `XOLIRX_Setup_2.3.0.exe` (installer with Start Menu and desktop shortcuts, per-user, no admin rights) or `XOLIRX.exe` (portable, no installation). Administrator rights are needed only for TUN mode and Kill Switch.
+Download the latest release from [Releases](https://github.com/xolirx/XOLIRX-CLIENT/releases/latest): `XOLIRX_Setup_2.4.0.exe` (installer with Start Menu and desktop shortcuts, per-user, no admin rights) or `XOLIRX.exe` (portable, no installation). Administrator rights are needed only for TUN mode and Kill Switch.
 
 ---
 
