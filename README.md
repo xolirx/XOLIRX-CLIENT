@@ -1,7 +1,7 @@
 # XOLIRX VPN
 
 **Клиент подписок для Windows 10/11 на Xray-core и sing-box.**
-Один portable-файл, без установки, с настоящим туннелем, проверкой IP и аккуратным терминальным интерфейсом.
+Устанавливается за пару кликов, с настоящим туннелем, проверкой IP и аккуратным терминальным интерфейсом.
 
 [![Release](https://img.shields.io/github/v/release/xolirx/XOLIRX-CLIENT?label=release&color=2ea043)](https://github.com/xolirx/XOLIRX-CLIENT/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0078d4)](#системные-требования)
@@ -21,12 +21,7 @@ XOLIRX VPN — авторский клиент подписок. Приложе�
 
 ## Скачать
 
-Откройте [последний релиз](https://github.com/xolirx/XOLIRX-CLIENT/releases/latest) и выберите один из вариантов:
-
-| Вариант | Файл | Для чего |
-| --- | --- | --- |
-| **Установщик** (рекомендуется) | `XOLIRX_Setup_2.4.0.exe` | Ярлыки в меню «Пуск» и на рабочем столе, штатное удаление через «Программы и компоненты». Устанавливается для текущего пользователя, права администратора не нужны. |
-| **Portable** | `XOLIRX.exe` | Один файл, установка не требуется — удобно запускать с флешки. |
+Откройте [последний релиз](https://github.com/xolirx/XOLIRX-CLIENT/releases/latest) и скачайте **`XOLIRX_Setup_2.4.0.exe`** — ярлыки в меню «Пуск» и на рабочем столе, штатное удаление через «Программы и компоненты». Устанавливается для текущего пользователя, права администратора не нужны.
 
 Windows SmartScreen может предупредить, потому что сборка не подписана сертификатом: «Подробнее» → «Выполнить в любом случае».
 
@@ -91,7 +86,7 @@ Windows SmartScreen может предупредить, потому что с�
 
 ## Как начать
 
-1. Установите `XOLIRX_Setup_2.4.0.exe` или запустите portable `XOLIRX.exe`.
+1. Установите `XOLIRX_Setup_2.4.0.exe`.
 2. Откройте вкладку **Подписки** и вставьте ссылку на подписку или ключ.
 3. Дождитесь загрузки списка серверов.
 4. Выберите узел (или включите **авто**) и нажмите **Подключить**.
@@ -157,12 +152,12 @@ TUN создаёт виртуальный сетевой адаптер и ме�
 
 ## English
 
-**XOLIRX VPN** is a portable Windows 10/11 subscription client built on Xray-core and sing-box. It supports VLESS (Reality/TLS, TCP/XHTTP/WS/gRPC), VMess, Trojan, Shadowsocks, Hysteria2, SOCKS5 and HTTP proxies; imports Xray JSON, sing-box JSON, Clash/Mihomo YAML, base64 lists and single keys; verifies the external IP before and after connecting; refreshes subscriptions at startup and on the provider's schedule; and ships with Russian and English UI. You can also set your own background image (JPG, PNG or WebP up to 25 MB).
+**XOLIRX VPN** is a Windows 10/11 subscription client built on Xray-core and sing-box. It supports VLESS (Reality/TLS, TCP/XHTTP/WS/gRPC), VMess, Trojan, Shadowsocks, Hysteria2, SOCKS5 and HTTP proxies; imports Xray JSON, sing-box JSON, Clash/Mihomo YAML, base64 lists and single keys; verifies the external IP before and after connecting; refreshes subscriptions at startup and on the provider's schedule; and ships with Russian and English UI. You can also set your own background image (JPG, PNG or WebP up to 25 MB).
 
 Version 2.4.0 adds **automatic Xray-core updates**: the client checks the official GitHub release, downloads the Windows build in the background, verifies SHA-256 and tests the current config before switching, and keeps the previous working core on any failure. The update is installed while the tunnel is off and is picked up on the next connection; it can be disabled in Settings → Core. This release also ships with Xray-core 26.11.9 and the Happ-compatible routing profiles, themes, onboarding and fast verified connections introduced in 2.3.0.
 
-Download the latest release from [Releases](https://github.com/xolirx/XOLIRX-CLIENT/releases/latest): `XOLIRX_Setup_2.4.0.exe` (installer with Start Menu and desktop shortcuts, per-user, no admin rights) or `XOLIRX.exe` (portable, no installation). Administrator rights are needed only for TUN mode and Kill Switch.
+Download the latest release from [Releases](https://github.com/xolirx/XOLIRX-CLIENT/releases/latest): `XOLIRX_Setup_2.4.0.exe` (installer with Start Menu and desktop shortcuts, per-user, no admin rights). Administrator rights are needed only for TUN mode and Kill Switch.
 
 ---
 
-© 2026 XOLIRX · Windows 10/11 x64 · portable
+© 2026 XOLIRX · Windows 10/11 x64
