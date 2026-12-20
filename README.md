@@ -1,19 +1,36 @@
-# XOLIRX VPN
+<div align="center">
+  <img src="assets/banner.png" alt="XOLIRX VPN — клиент подписок для Windows 10/11" width="100%">
+</div>
 
-**Клиент подписок для Windows 10/11 на Xray-core и sing-box.**
-Устанавливается за пару кликов, с настоящим туннелем, проверкой IP и аккуратным терминальным интерфейсом.
+<p align="center">
+  <b>Клиент подписок для Windows 10/11 на Xray-core и sing-box.</b><br>
+  Настоящий туннель, проверка IP, Happ-маршрутизация и терминальный интерфейс — в одном тёмном приложении.
+</p>
 
-[![Release](https://img.shields.io/github/v/release/xolirx/XOLIRX-CLIENT?label=release&color=2ea043)](https://github.com/xolirx/XOLIRX-CLIENT/releases/latest)
-[![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0078d4)](#системные-требования)
-[![Version](https://img.shields.io/badge/version-2.4.0-7aa2f7)](https://github.com/xolirx/XOLIRX-CLIENT/releases/tag/v2.4.0)
+<p align="center">
+  <a href="https://github.com/xolirx/XOLIRX-CLIENT/releases/latest"><img src="https://img.shields.io/github/v/release/xolirx/XOLIRX-CLIENT?style=for-the-badge&label=release&labelColor=0a0a0a&color=7aa2f7&v=2" alt="Release"></a>
+  <a href="https://github.com/xolirx/XOLIRX-CLIENT/releases"><img src="https://img.shields.io/github/downloads/xolirx/XOLIRX-CLIENT/total?style=for-the-badge&label=downloads&labelColor=0a0a0a&color=2ea043&v=2" alt="Downloads"></a>
+  <img src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-7aa2f7?style=for-the-badge&logo=windows&logoColor=0a0a0a&labelColor=0a0a0a&v=2" alt="Windows 10/11 x64">
+  <img src="https://img.shields.io/badge/Electron-45-47848F?style=for-the-badge&logo=electron&logoColor=white&v=2" alt="Electron 45">
+  <img src="https://img.shields.io/badge/%D1%8F%D0%B7%D1%8B%D0%BA-RU%20%2F%20EN-7aa2f7?style=for-the-badge&labelColor=0a0a0a&v=2" alt="RU / EN">
+</p>
 
-[Скачать](#скачать) · [Возможности](#возможности) · [Как начать](#как-начать) · [FAQ](#faq) · [Обратная связь](#обратная-связь)
+<p align="center">
+  <a href="#скачать"><b>Скачать</b></a> &nbsp;·&nbsp;
+  <a href="#скриншоты"><b>Скриншоты</b></a> &nbsp;·&nbsp;
+  <a href="#возможности"><b>Возможности</b></a> &nbsp;·&nbsp;
+  <a href="#как-начать"><b>Как начать</b></a> &nbsp;·&nbsp;
+  <a href="#faq"><b>FAQ</b></a> &nbsp;·&nbsp;
+  <a href="#english"><b>English</b></a>
+</p>
 
----
+<p align="center">
+  <img src="assets/line.png" alt="" width="100%">
+</p>
 
 ## Что это
 
-XOLIRX VPN — авторский клиент подписок. Приложение принимает ссылку на подписку или отдельный ключ, поднимает туннель через **Xray-core** или **sing-box** и показывает реальное состояние соединения: сервер, внешний IP, пинг, скорость и журнал.
+**XOLIRX VPN** — авторский клиент подписок. Приложение принимает ссылку на подписку или отдельный ключ, поднимает туннель через **Xray-core** или **sing-box** и показывает реальное состояние соединения: сервер, внешний IP, пинг, скорость и журнал.
 
 - Никаких встроенных подписок и «бесплатных» серверов — вы подключаете свою подписку.
 - Нет телеметрии и аналитики: настройки, журнал и ссылки хранятся только на компьютере.
@@ -21,13 +38,37 @@ XOLIRX VPN — авторский клиент подписок. Приложе�
 
 ## Скачать
 
-Откройте [последний релиз](https://github.com/xolirx/XOLIRX-CLIENT/releases/latest) и скачайте **`XOLIRX_Setup_2.4.0.exe`** — ярлыки в меню «Пуск» и на рабочем столе, штатное удаление через «Программы и компоненты». Устанавливается для текущего пользователя, права администратора не нужны.
+<p align="center">
+  <a href="https://github.com/xolirx/XOLIRX-CLIENT/releases/latest"><img src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D0%B4%D0%BB%D1%8F%20Windows-XOLIRX%20VPN%202.4.0-7aa2f7?style=for-the-badge&logo=windows&logoColor=0a0a0a&labelColor=0a0a0a&v=2" alt="Скачать XOLIRX VPN 2.4.0 для Windows"></a>
+</p>
 
-Windows SmartScreen может предупредить, потому что сборка не подписана сертификатом: «Подробнее» → «Выполнить в любом случае».
+**Текущий установщик:** [`XOLIRX_Setup_2.4.0.exe`](https://github.com/xolirx/XOLIRX-CLIENT/releases/latest/download/XOLIRX_Setup_2.4.0.exe) (~111 МБ) · SHA-256 `81cdc70a1877723c3629c4281de3b31690f1cb8a7e8604ebfb900580e93d9628`
+
+Ярлыки в меню «Пуск» и на рабочем столе, штатное удаление через «Программы и компоненты». Устанавливается для текущего пользователя, права администратора не нужны.
+
+> [!WARNING]
+> Windows SmartScreen может предупредить, потому что сборка не подписана сертификатом: **«Подробнее» → «Выполнить в любом случае»**. Скачивайте установщик только со страницы [Releases](https://github.com/xolirx/XOLIRX-CLIENT/releases) этого репозитория.
 
 Ядра Xray-core и sing-box скачиваются автоматически при первом подключении и проверяются по SHA-256. Для этого нужен интернет один раз. После этого Xray-core сам проверяет новые версии на GitHub, скачивает их в фоне, проверяет SHA-256 и совместимость с текущим конфигом, а затем заменяет ядро — обновление подхватится при следующем подключении.
 
-> Требуются права администратора только для режима **TUN** и **Kill Switch**. Системный прокси работает без повышения прав.
+> [!NOTE]
+> Права администратора требуются только для режима **TUN** и **Kill Switch**. Системный прокси работает без повышения прав.
+
+## Скриншоты
+
+<p align="center">
+  <img src="docs/screenshots/main-ru.png" alt="XOLIRX VPN — главная: туннель активен" width="100%">
+</p>
+
+| Главная · English | Подписки |
+| :---: | :---: |
+| ![Main EN](docs/screenshots/main-en.png) | ![Subscriptions](docs/screenshots/subscriptions-ru.png) |
+
+| Маршрутизация | Журнал |
+| :---: | :---: |
+| ![Routing](docs/screenshots/routing-ru.png) | ![Log](docs/screenshots/log-ru.png) |
+
+Интерфейс выполнен в терминальной эстетике (`#0a0a0a`, `#d4d4d4`, `#7aa2f7`, `#6ee7a0`), шрифт — JetBrains Mono. Русский и английский языки переключаются на лету, темы и акцент настраиваются во вкладке «Настройки». На скриншотах — демонстрационные данные.
 
 ## Возможности
 
@@ -54,7 +95,7 @@ Windows SmartScreen может предупредить, потому что с�
 
 - **Профили в формате Happ:** deeplink `happ://routing/add/…` и `happ://routing/onadd/…`, JSON-профиль, ссылка на файл, HTTP-заголовок `routing` и GitHub-репозиторий.
 - Поддержаны поля Happ: `GlobalProxy`, `RouteOrder`, `DirectSites`, `DirectIp`, `ProxySites`, `ProxyIp`, `BlockSites`, `BlockIp`, `DomainStrategy`, `DnsHosts`, `Geoipurl`, `Geositeurl` и DNS-настройки.
-- Импорт из репозитория: например, `https://github.com/hydraponique/roscomvpn-routing` — XOLIRX сам найдёт JSON и deeplink-файлы.
+- Импорт из репозитория: например, [`hydraponique/roscomvpn-routing`](https://github.com/hydraponique/roscomvpn-routing) — XOLIRX сам найдёт JSON и deeplink-файлы.
 - **GlobalProxy: false** — через VPN идут только правила, остальное напрямую. **RouteOrder** задаёт приоритет block / proxy / direct.
 - Geo-правила (`geosite:` / `geoip:`) работают в Xray-core после загрузки `geoip.dat` и `geosite.dat`. В sing-box (Hysteria2) используются только явные домены и IP — приложение предупреждает об этом.
 - Экспорт любого профиля обратно в Happ-ссылку одной кнопкой.
@@ -81,8 +122,17 @@ Windows SmartScreen может предупредить, потому что с�
 - **Восстановление сети** после сбоя или аварийного завершения: системный прокси, правила firewall, TUN-адаптер и порты возвращаются в исходное состояние.
 - **Быстрое подключение:** системный прокси применяется сразу после запуска ядра (~1 с), а проверка IP и трафика идёт в фоне. Если сервер не пропускает трафик или IP не изменился — соединение сбрасывается и автоматически выбирается следующий сервер.
 - **Автообновление Xray-core:** проверка новых релизов на GitHub, загрузка в фоне, проверка SHA-256 и тестовый запуск конфига. При ошибке или несовместимости остаётся рабочая версия. Отключается в настройках, там же есть ручная проверка.
-- Диагностика: ядра, версии, порты, DNS, системный прокси, TUN, права, Kill Switch, автозапуск, файл лога.
-- Журнал без ключей и паролей: UUID, пароли и токены маскируются.
+- **Диагностика:** ядра, версии, порты, DNS, системный прокси, TUN, права, Kill Switch, автозапуск, файл лога.
+- **Журнал без секретов:** UUID, пароли и токены маскируются.
+
+## Под капотом
+
+| Компонент | Версия и роль |
+| --- | --- |
+| **Xray-core** | `26.11.9` — VLESS / VMess / Trojan / Shadowsocks, Reality, XHTTP, Happ-маршрутизация |
+| **sing-box** | `1.14.4` — Hysteria2 и TUN-режим (`xolirx-tun`) |
+| **Electron** | `45.3.1` · Node.js 24 — десктопная оболочка для Windows 10/11 x64 |
+| **Интерфейс** | HTML / CSS / JavaScript, JetBrains Mono, темы и произвольный акцент |
 
 ## Как начать
 
@@ -148,7 +198,9 @@ TUN создаёт виртуальный сетевой адаптер и ме�
 
 Поддержка необязательна: реквизиты Ozon Банка есть на вкладке «О программе».
 
----
+<p align="center">
+  <img src="assets/line.png" alt="" width="100%">
+</p>
 
 ## English
 
@@ -158,6 +210,10 @@ Version 2.4.0 adds **automatic Xray-core updates**: the client checks the offici
 
 Download the latest release from [Releases](https://github.com/xolirx/XOLIRX-CLIENT/releases/latest): `XOLIRX_Setup_2.4.0.exe` (installer with Start Menu and desktop shortcuts, per-user, no admin rights). Administrator rights are needed only for TUN mode and Kill Switch.
 
+> Windows SmartScreen may warn because the build is not code-signed: **More info → Run anyway**.
+
 ---
 
-© 2026 XOLIRX · Windows 10/11 x64
+<p align="center">
+  <sub>© 2026 XOLIRX · Windows 10/11 x64 · <a href="https://github.com/xolirx">github.com/xolirx</a></sub>
+</p>
